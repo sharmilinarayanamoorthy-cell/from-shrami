@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Dear BestFriend Sakthi 💖</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #3b0a45, #120018 70%);
+    font-family: "Segoe UI", sans-serif;
+    color: white;
+}
+
+/* Main Slide */
+.slide {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+/* Heading */
+h1 {
+    font-size: 55px;
+    color: #ff8bd8;
+    text-shadow: 0 0 10px #ff4fc3,
+                 0 0 30px #ff1493;
+    animation: glow 2s infinite alternate;
+}
+
+h2 {
+    margin-top: 10px;
+    font-size: 28px;
+    color: #ffd6f5;
+}
+
+/* 3D Heart */
+.heart {
+    width: 130px;
+    height: 130px;
+    position: relative;
+    margin: 50px 0 35px;
+    transform: rotate(-45deg);
+    background: linear-gradient(145deg, #ff4d9d, #d60065);
+    box-shadow:
+        10px 10px 25px #6b0035,
+        -5px -5px 15px #ff9bd1,
+        inset 5px 5px 15px rgba(255,255,255,0.4),
+        inset -8px -8px 15px rgba(80,0,40,0.5);
+    animation: heartbeat 1.2s infinite;
+}
+
+/* Heart circles */
+.heart::before,
+.heart::after {
+    content: "";
+    width: 130px;
+    height: 130px;
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #ff4d9d, #d60065);
+    box-shadow:
+        inset 5px 5px 15px rgba(255,255,255,0.4),
+        inset -8px -8px 15px rgba(80,0,40,0.5);
+}
+
+.heart::before {
+    top: -65px;
+    left: 0;
+}
+
+.heart::after {
+    left: 65px;
+    top: 0;
+}
+
+/* Text inside heart */
+.heart-text {
+    position: absolute;
+    z-index: 5;
+    transform: rotate(45deg);
+    width: 180px;
+    left: -25px;
+    top: 45px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 8px #fff;
+}
+
+/* Message */
+.message {
+    font-size: 22px;
+    max-width: 700px;
+    line-height: 1.6;
+    color: #ffe6f7;
+}
+
+.name {
+    color: #ff75c8;
+    font-weight: bold;
+}
+
+/* Glow animation */
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ff4fc3;
+    }
+    to {
+        text-shadow: 0 0 30px #ff1493,
+                     0 0 50px #ff4fc3;
+    }
+}
+
+/* Heartbeat */
+@keyframes heartbeat {
+    0%, 100% {
+        transform: rotate(-45deg) scale(1);
+    }
+    50% {
+        transform: rotate(-45deg) scale(1.12);
+    }
+}
+
+/* Floating hearts */
+.floating-heart {
+    position: absolute;
+    color: #ff69b4;
+    font-size: 25px;
+    animation: float 6s linear infinite;
+    opacity: 0;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh) scale(1.5);
+        opacity: 0;
+    }
+}
+
+.floating-heart:nth-child(1) { left: 10%; animation-delay: 1s; }
+.floating-heart:nth-child(2) { left: 25%; animation-delay: 3s; }
+.floating-heart:nth-child(3) { left: 75%; animation-delay: 2s; }
+.floating-heart:nth-child(4) { left: 90%; animation-delay: 4s; }
+</style>
+</head>
+
+<body>
+
+<div class="slide">
+
+    <div class="floating-heart">💗</div>
+    <div class="floating-heart">💕</div>
+    <div class="floating-heart">💖</div>
+    <div class="floating-heart">💓</div>
+
+    <h1>🎂 Happy Birthday 💕❤️‍🩹🎂</h1>
+
+    <h2>My Dearest <span class="name">Sakthi</span> 💕</h2>
+
+    <div class="heart">
+        <div class="heart-text">LOVE YOU 💖</div>
+    </div>
+
+    <p class="message">
+        Wishing you a beautiful birthday filled with
+        <span class="name">love, happiness & endless smiles🌏🫀</span> ✨<br>
+        May all your dreams come true! 🥰 and I am always with you🫂🫶🏻
+        Your my always Favorite Person in the world🌙🌕
+    </p>
+
+</div>
+
+</body>
+</html>
